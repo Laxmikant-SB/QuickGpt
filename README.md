@@ -32,22 +32,6 @@ The frontend and backend are deployed separately on **Vercel**, with **MongoDB A
 
 ---
 
-## 📸 Screenshots
-
-| 🔐 Login Page | 🏠 Homepage |
-|---|---|
-| *Add screenshot here* | *Add screenshot here* |
-
-| 💬 AI Chat Interface | 🎨 AI Image Generator |
-|---|---|
-| *Add screenshot here* | *Add screenshot here* |
-
-| 💰 Credit Plans | 💳 Stripe Checkout |
-|---|---|
-| *Add screenshot here* | *Add screenshot here* |
-
----
-
 ## ✨ Features
 
 | Feature | Description |
